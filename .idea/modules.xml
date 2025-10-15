@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Module 4/Topic_12_Servlet_JSP/1_Introduction/1_Introduction.iml" filepath="$PROJECT_DIR$/Module 4/Topic_12_Servlet_JSP/1_Introduction/1_Introduction.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 4/Topic_12_Servlet_JSP/2_Servlet_GET_POST/2_Servlet_GET_POST.iml" filepath="$PROJECT_DIR$/Module 4/Topic_12_Servlet_JSP/2_Servlet_GET_POST/2_Servlet_GET_POST.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 4/Topic_12_Servlet_JSP/3_ServletConfig_ServletContext/3_ServletConfig_ServletContext.iml" filepath="$PROJECT_DIR$/Module 4/Topic_12_Servlet_JSP/3_ServletConfig_ServletContext/3_ServletConfig_ServletContext.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 4/Topic_12_Servlet_JSP/4_Servlet_Cookies_Session/4_Servlet_Cookies_Session.iml" filepath="$PROJECT_DIR$/Module 4/Topic_12_Servlet_JSP/4_Servlet_Cookies_Session/4_Servlet_Cookies_Session.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 4/Topic_12_Servlet_JSP/6_JSP_Beans/6_JSP_Beans.iml" filepath="$PROJECT_DIR$/Module 4/Topic_12_Servlet_JSP/6_JSP_Beans/6_JSP_Beans.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 1/Topic_02_OOPS_Inheritance/Assignments/Assignments.iml" filepath="$PROJECT_DIR$/Module 1/Topic_02_OOPS_Inheritance/Assignments/Assignments.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 1/Topic_01_Java_Fundamentals/Assignments/Assignments2.iml" filepath="$PROJECT_DIR$/Module 1/Topic_01_Java_Fundamentals/Assignments/Assignments2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 1/Module 1.iml" filepath="$PROJECT_DIR$/Module 1/Module 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 2/Module 2.iml" filepath="$PROJECT_DIR$/Module 2/Module 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 1/Topic_01_Java_Fundamentals/Topic_01_Java_Fundamentals.iml" filepath="$PROJECT_DIR$/Module 1/Topic_01_Java_Fundamentals/Topic_01_Java_Fundamentals.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 1/Topic_02_OOPS_Inheritance/Topic_02_OOPS_Inheritance.iml" filepath="$PROJECT_DIR$/Module 1/Topic_02_OOPS_Inheritance/Topic_02_OOPS_Inheritance.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 1/Topic_03_Abstraction_Packages_Exception_Handling/Topic_03_Abstraction_Packages_Exception_Handling.iml" filepath="$PROJECT_DIR$/Module 1/Topic_03_Abstraction_Packages_Exception_Handling/Topic_03_Abstraction_Packages_Exception_Handling.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 1/Topic_04_Wrapper_Classes/Topic_04_Wrapper_Classes.iml" filepath="$PROJECT_DIR$/Module 1/Topic_04_Wrapper_Classes/Topic_04_Wrapper_Classes.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 1/Topic_05_IO_Streams/Topic_05_IO_Streams.iml" filepath="$PROJECT_DIR$/Module 1/Topic_05_IO_Streams/Topic_05_IO_Streams.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 1/Topic_06_Collection/Topic_06_Collection.iml" filepath="$PROJECT_DIR$/Module 1/Topic_06_Collection/Topic_06_Collection.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Module 2/Topic_08_RDBMS_SQL_JDBC/Topic_08_RDBMS_SQL_JDBC.iml" filepath="$PROJECT_DIR$/Module 2/Topic_08_RDBMS_SQL_JDBC/Topic_08_RDBMS_SQL_JDBC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/Wipro_Java_Full_Stack_Talentnext.iml" filepath="$PROJECT_DIR$/.idea/Wipro_Java_Full_Stack_Talentnext.iml" />
+    </modules>
+  </component>
+</project>
